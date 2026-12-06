@@ -114,12 +114,12 @@ Quero escolher meu próximo passo na Carreira AI Builder.
 
 ### Como foi para você
 
-```
+
 Foi bem diferente com o que estou habituado no dia a dia usando IA. 
 Até hoje, nunca tinha usado esses meios e forma de usar a IA.
 Gostei e já estou aderindo. 
 Obrigado DIO.
-```
+
 
 ---
 
