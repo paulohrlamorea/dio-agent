@@ -62,11 +62,13 @@ A pesquisa na web usa a busca do seu harness. Se ele não tiver busca própria, 
 
 ---
 
-## 📝 Modelos de prompt
+## 📝 Minha entrega
 
 Copie, preencha o que está entre colchetes e envie. Não precisa de formato perfeito: o agente pede mais detalhes se precisar.
 
 **🗺️ Plano de estudos**
+
+<img width="1042" height="736" alt="Captura de tela 2026-12-05 204135" src="https://github.com/user-attachments/assets/e11e439b-f4ee-48e4-945a-6f7fb9034c1a" />
 
 ```
 Quero montar um plano de estudos.
@@ -79,6 +81,8 @@ Quero montar um plano de estudos.
 
 **🔓 Destravar desafio**
 
+<img width="980" height="633" alt="image" src="https://github.com/user-attachments/assets/889dd3d3-c9bd-4866-a8b0-82b90deb2618" />
+
 ```
 Estou travado em um Desafio de [Código, Projeto ou Criativo] da DIO.
 - O que o desafio pede: [cole o enunciado ou, no Desafio de Projeto, o link do repositório do desafio]
@@ -89,6 +93,9 @@ Me ajuda a destravar sem dar a resposta pronta.
 
 **💡 Explicar conceito**
 
+<img width="987" height="544" alt="image" src="https://github.com/user-attachments/assets/19e29561-f355-4e2e-8496-5c8324318ff8" />
+
+
 ```
 Me explica o conceito de [ex: API, laço de repetição, herança].
 - Meu nível: [nunca vi, já ouvi falar, quero aprofundar]
@@ -96,11 +103,22 @@ Me explica o conceito de [ex: API, laço de repetição, herança].
 
 **🧭 Caminho AI Builder**
 
+<img width="1038" height="941" alt="image" src="https://github.com/user-attachments/assets/2bfaa1c4-4640-4617-9b8e-c67a9bbcae41" />
+
 ```
 Quero escolher meu próximo passo na Carreira AI Builder.
 - O que quero construir com IA: [ex: um produto para o meu negócio, um software, agentes que automatizam processos, ainda não sei]
 - Minha experiência com programação: [nenhuma, o básico, trabalho com desenvolvimento]
 - Meu objetivo: [ex: mudar de carreira, tirar uma ideia do papel]
+```
+
+### Como foi para você
+
+```
+Foi bem diferente com o que estou habituado no dia a dia usando IA. 
+Até hoje, nunca tinha usado esses meios e forma de usar a IA.
+Gostei e já estou aderindo. 
+Obrigado DIO.
 ```
 
 ---
